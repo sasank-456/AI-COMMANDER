@@ -23,8 +23,9 @@ export function useIncidentSocket(incidentId) {
   useEffect(() => {
     if (!incidentId) return undefined;
     const protocol = window.location.protocol === 'https:' ? 'wss' : 'ws';
+    const backendUrl = import.meta.env.VITE_WS_BACKEND_URL || window.location.host;
     const socket = new WebSocket(
-      `${protocol}://${window.location.host}/ws/incident/${incidentId}`
+      `${protocol}://${backendUrl}/ws/incident/${incidentId}`
     );
     socketRef.current = socket;
 
