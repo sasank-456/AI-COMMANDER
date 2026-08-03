@@ -1,0 +1,16 @@
+trainable params: 1,081,344 || all params: 495,114,112 || trainable%: 0.2184
+{'loss': '1.298', 'grad_norm': '1.989', 'learning_rate': '0.0001365', 'epoch': '1'}
+{'eval_loss': '0.6324', 'eval_runtime': '326.3', 'eval_samples_per_second': '0.11', 'eval_steps_per_second': '0.015', 'epoch': '1'}
+{'loss': '0.3849', 'grad_norm': '1.709', 'learning_rate': '6.984e-05', 'epoch': '2'}
+{'eval_loss': '0.2053', 'eval_runtime': '523', 'eval_samples_per_second': '0.069', 'eval_steps_per_second': '0.01', 'epoch': '2'}
+{'loss': '0.1365', 'grad_norm': '1.007', 'learning_rate': '3.175e-06', 'epoch': '3'}
+{'eval_loss': '0.1046', 'eval_runtime': '95.11', 'eval_samples_per_second': '0.378', 'eval_steps_per_second': '0.053', 'epoch': '3'}
+{'train_runtime': '3.677e+04', 'train_samples_per_second': '0.014', 'train_steps_per_second': '0.002', 'train_loss': '0.6066', 'epoch': '3'}
+======================================================================
+lora training summary
+======================================================================
+  train_loss_by_epoch: [1.2984, 0.3849, 0.1365]
+  val_loss_by_epoch: [0.6324, 0.2053, 0.1046]
+  training_time_seconds: 36766.735333699966
+  hardware_used: CPU (Intel64 Family 6 Model 186 Stepping 2, GenuineIntel)
+  final_adapter_path: D:\AI INCIDENT COMMANDER\models\incident_summarizer_lora\adapter

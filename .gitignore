@@ -1,0 +1,17 @@
+# Raw dataset: 190 MB zip + extraction — regenerate via `python -m src.data_loader`
+data/raw/
+
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.pytest_cache_local/
+.pytest_tmp/
+.mpl_cache/
+.npm-cache/
+node_modules/
+
+# Ignore large generated data and database files
+data/adversarial/*.json
+data/processed/chroma_store/
+data/processed/latency_results.json

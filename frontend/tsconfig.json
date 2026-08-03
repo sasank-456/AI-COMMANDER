@@ -1,0 +1,35 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "useDefineForClassFields": true,
+    "lib": ["ES2020", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "skipLibCheck": true,
+
+    "moduleResolution": "bundler",
+    "allowImportingTsExtensions": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noEmit": true,
+    "jsx": "react-jsx",
+
+    /* The dashboard predates TypeScript: the incident panels and their tests are
+       .jsx and stay that way, so `allowJs` lets the new .tsx shell import them
+       without a rewrite that the test suite would have to follow. `checkJs` is
+       off deliberately — type-checking untyped legacy JSX would produce noise,
+       not safety. */
+    "allowJs": true,
+    "checkJs": false,
+
+    "strict": true,
+    "noUnusedLocals": false,
+    "noUnusedParameters": false,
+    "noFallthroughCasesInSwitch": true,
+
+    /* No `baseUrl`: TypeScript 6 removed it, and `paths` alone resolves relative
+       to this file, which is what the `@/` alias needs. It must stay in step
+       with the matching `resolve.alias` entry in vite.config.js. */
+    "paths": { "@/*": ["./src/*"] }
+  },
+  "include": ["src", "vite.config.js"]
+}

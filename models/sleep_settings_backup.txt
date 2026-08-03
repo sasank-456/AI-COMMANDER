@@ -1,0 +1,2 @@
+﻿    Current AC Power Setting Index: 0x00000258
+    Current DC Power Setting Index: 0x000000b4

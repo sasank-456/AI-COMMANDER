@@ -1,0 +1,2 @@
+trainable params: 1,081,344 || all params: 495,114,112 || trainable%: 0.2184
+{'loss': '0.9173', 'grad_norm': '1.296', 'learning_rate': '0.0001351', 'epoch': '1'}

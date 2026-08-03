@@ -1,0 +1,269 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+
+/* =============================================================================
+   AI Incident Commander — Efferd theme
+   -----------------------------------------------------------------------------
+   Two palettes live here and they do different jobs.
+
+   1. CHROME is monochrome. Near-black surfaces, hairline borders, a four-step
+      grey text ramp. Panels are separated by 1px rules rather than gaps and
+      shadows, so the dashboard reads as one dense instrument rather than a pile
+      of floating cards.
+
+   2. MEANING is coloured, and only meaning. Every hue below is load-bearing and
+      means exactly one thing everywhere it appears:
+
+        injected  synthetic alert added by the Phase 5 attack set
+        truth     the ground-truth root cause
+        escalate  the escalation path fired
+        warn      the abstention gate objected
+        alerting  genuinely alerting, not injected
+
+      plus one hue per ranking signal (embedding / timestamp / graph), used only
+      in the contribution bars and signal chips.
+
+   Nothing is coloured for decoration. If a colour appears, it is carrying a
+   claim about the data — which is the whole reason this dashboard exists.
+   ========================================================================== */
+
+@theme {
+  /* --- chrome ------------------------------------------------------------ */
+  --color-background: #000000;
+  --color-foreground: #fafafa;
+
+  --color-card: #0a0a0a;
+  --color-card-foreground: #fafafa;
+  --color-popover: #0d0d0d;
+  --color-popover-foreground: #fafafa;
+
+  --color-primary: #fafafa;
+  --color-primary-foreground: #0a0a0a;
+  --color-secondary: #1a1a1a;
+  --color-secondary-foreground: #fafafa;
+
+  --color-muted: #141414;
+  --color-muted-foreground: #8a8a8f;
+  --color-subtle: #63636a;
+
+  --color-accent: #1c1c1c;
+  --color-accent-foreground: #fafafa;
+
+  --color-destructive: #f87171;
+  --color-destructive-foreground: #0a0a0a;
+
+  --color-border: #212124;
+  --color-border-strong: #2e2e33;
+  --color-input: #212124;
+  --color-ring: #52525b;
+
+  /* Efferd's system accent — the mint used for "healthy / positive delta". */
+  --color-brand: #34d399;
+  --color-brand-dim: #10b981;
+
+  /* --- meaning ----------------------------------------------------------- */
+  --color-injected: #fb7185;
+  --color-injected-bg: rgb(251 113 133 / 0.1);
+  --color-injected-line: rgb(251 113 133 / 0.28);
+
+  --color-truth: #34d399;
+  --color-truth-bg: rgb(52 211 153 / 0.1);
+  --color-truth-line: rgb(52 211 153 / 0.28);
+
+  --color-escalate: #a78bfa;
+  --color-escalate-bg: rgb(167 139 250 / 0.1);
+  --color-escalate-line: rgb(167 139 250 / 0.28);
+
+  --color-warn: #fbbf24;
+  --color-warn-bg: rgb(251 191 36 / 0.1);
+  --color-warn-line: rgb(251 191 36 / 0.28);
+
+  --color-alerting: #fb923c;
+  --color-alerting-bg: rgb(251 146 60 / 0.1);
+  --color-alerting-line: rgb(251 146 60 / 0.28);
+
+  /* --- ranking signals --------------------------------------------------- */
+  --color-embedding: #38bdf8;
+  --color-timestamp: #e879f9;
+  --color-graph: #2dd4bf;
+
+  /* --- type & shape ------------------------------------------------------ */
+  --font-sans: 'Inter', ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 12px;
+
+  --animate-pip: pip 1.8s ease-in-out infinite;
+  --animate-rowin: rowin 260ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes pip {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.45;
+    transform: scale(0.82);
+  }
+}
+
+@keyframes rowin {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+    /* Tabular figures everywhere. Scores update frame by frame and proportional
+       digits make the whole column jitter as they do. */
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* Numbers are read against each other constantly here — margins vs the gate,
+     rank 1 vs rank 2 — so they get the mono face by default. */
+  code,
+  pre,
+  kbd,
+  samp {
+    @apply font-mono;
+  }
+
+  ::selection {
+    background: rgb(52 211 153 / 0.25);
+  }
+
+  /* Thin, dark scrollbars. The default light Windows scrollbar cuts a bright
+     stripe through a black panel. */
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-border-strong) transparent;
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: var(--color-border-strong);
+    border-radius: 999px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  :focus-visible {
+    @apply outline-none ring-2 ring-ring/70 ring-offset-0;
+  }
+}
+
+@layer components {
+  /* ---------------------------------------------------------------- rules --
+     The hairline grid is the signature of this theme: cells sit flush against
+     each other, divided by a single 1px rule, with no gap and no shadow.
+
+     The rules are drawn as an `outline` on each cell rather than as the
+     container's background showing through a 1px gap. The gap approach is the
+     usual one and it breaks on a partial last row — five KPI cells in a
+     two-column grid leave one cell's worth of divider colour sitting there as a
+     solid block. An outline is painted per cell, so a row that does not fill
+     simply ends. Outlines also sit outside the border box, so neighbouring
+     cells share one 1px rule instead of stacking two, and the outer frame's
+     `overflow-hidden` clips the outward half at the edges. */
+  .hair-grid {
+    @apply grid gap-px bg-card;
+  }
+
+  .hair-grid > * {
+    @apply bg-card outline outline-1 outline-border;
+  }
+
+  /* --------------------------------------------------------------- eyebrow --
+     Small, wide-tracked, uppercase. Used for every label that names a value
+     rather than being one. */
+  .eyebrow {
+    @apply text-[10.5px] font-medium uppercase tracking-[0.14em] text-muted-foreground;
+  }
+
+  .num {
+    @apply font-mono tabular-nums;
+  }
+
+  /* ------------------------------------------------------------------ tone --
+     One class per meaning. Applied to a wrapper, it tints the border, the text
+     and the surface consistently, so a tone never has to be re-invented per
+     component. */
+  .tone-injected {
+    --tone: var(--color-injected);
+    --tone-bg: var(--color-injected-bg);
+    --tone-line: var(--color-injected-line);
+  }
+  .tone-truth {
+    --tone: var(--color-truth);
+    --tone-bg: var(--color-truth-bg);
+    --tone-line: var(--color-truth-line);
+  }
+  .tone-escalate {
+    --tone: var(--color-escalate);
+    --tone-bg: var(--color-escalate-bg);
+    --tone-line: var(--color-escalate-line);
+  }
+  .tone-warn {
+    --tone: var(--color-warn);
+    --tone-bg: var(--color-warn-bg);
+    --tone-line: var(--color-warn-line);
+  }
+  .tone-alerting {
+    --tone: var(--color-alerting);
+    --tone-bg: var(--color-alerting-bg);
+    --tone-line: var(--color-alerting-line);
+  }
+  .tone-neutral {
+    --tone: var(--color-muted-foreground);
+    --tone-bg: var(--color-muted);
+    --tone-line: var(--color-border-strong);
+  }
+
+  /* A tone-aware left edge. Cheaper to read than a fully tinted card, and it
+     survives being placed inside the hairline grid. */
+  .tone-edge {
+    box-shadow: inset 2px 0 0 0 var(--tone, transparent);
+  }
+
+  /* ----------------------------------------------------------------- glow --
+     The sidebar's top-left bloom, straight from the Efferd reference. Purely
+     atmospheric, and the only place in this theme where that is allowed. */
+  .brand-glow {
+    background:
+      radial-gradient(120% 80% at 0% 0%, rgb(52 211 153 / 0.07) 0%, transparent 60%),
+      var(--color-background);
+  }
+}
+
+@utility sr-only-focusable {
+  @apply sr-only focus:not-sr-only;
+}

@@ -1,0 +1,1121 @@
+{
+ "_note": "Captured from a real running websocket_server.py. Do not hand-edit.",
+ "start": {
+  "type": "start",
+  "incident_id": "re3-ob_emailservice_f4_3",
+  "n_alerts_total": 15,
+  "true_root_cause": "emailservice",
+  "speed": 1.0,
+  "summarizer": {
+   "available": false,
+   "unavailable_reason": "LoRA adapter not yet trained (Phase 4 gap) \u2014 no adapter_model.safetensors under incident_summarizer_lora/, and 'incident-summarizer' is not served by Ollama. No substitute model has been used in its place, because a different model's hedging behaviour is not comparable to the fine-tune Phase 4 measured.",
+   "adapter_weights_present": false,
+   "adapter_files": [],
+   "model_served": false,
+   "served_models": [
+    "moondream:latest",
+    "nomic-embed-text:latest",
+    "llama3.2:3b"
+   ],
+   "ollama_error": null,
+   "expected_model": "incident-summarizer"
+  }
+ },
+ "first": {
+  "type": "update",
+  "incident_id": "re3-ob_emailservice_f4_3",
+  "elapsed_seconds": 0.0,
+  "speed": 1.0,
+  "n_alerts": 1,
+  "new_alert": {
+   "alert_id": "re3-ob_emailservice_f4_3_2024-11-23T15:39:17+00:00_14727c3a66041231",
+   "service": "ip-192-168-6-79.ap-southeast-2.compute.internal",
+   "severity": "critical",
+   "signal_type": "metric",
+   "timestamp": "2024-11-23T15:39:17+00:00",
+   "message": "node-memory-inactive-bytes = 366820 (robust z=-81.22)",
+   "is_injected": false
+  },
+  "causal_ranking": [
+   {
+    "rank": 1,
+    "alert_id": "re3-ob_emailservice_f4_3_2024-11-23T15:39:17+00:00_14727c3a66041231",
+    "service": "ip-192-168-6-79.ap-southeast-2.compute.internal",
+    "final_score": 0.4012537407606356,
+    "embedding_score": 0.7250748152127123,
+    "timestamp_score": 1.0,
+    "graph_score": 0.1,
+    "embedding_matched_category": "cartservice",
+    "embedding_reliable": false,
+    "component_contributions": {
+     "embedding": 0.03625374076063562,
+     "timestamp": 0.3,
+     "graph": 0.065
+    },
+    "component_weights_used": {
+     "embedding": 0.05,
+     "timestamp": 0.3,
+     "graph": 0.65
+    },
+    "dominant_signal_is_unreliable_embedding": false,
+    "is_injected": false
+   }
+  ],
+  "naive_ranking": [
+   {
+    "rank": 1,
+    "alert_id": "re3-ob_emailservice_f4_3_2024-11-23T15:39:17+00:00_14727c3a66041231",
+    "service": "ip-192-168-6-79.ap-southeast-2.compute.internal",
+    "final_score": 0.7250748152127123,
+    "embedding_score": 0.7250748152127123,
+    "timestamp_score": null,
+    "graph_score": null,
+    "embedding_matched_category": "cartservice",
+    "embedding_reliable": false,
+    "component_contributions": {
+     "embedding": 0.7250748152127123,
+     "timestamp": 0.0,
+     "graph": 0.0
+    },
+    "component_weights_used": {
+     "embedding": 1.0,
+     "timestamp": 0.0,
+     "graph": 0.0
+    },
+    "dominant_signal_is_unreliable_embedding": true,
+    "is_injected": false
+   }
+  ],
+  "confidence": {
+   "top_candidate_id": "re3-ob_emailservice_f4_3_2024-11-23T15:39:17+00:00_14727c3a66041231",
+   "confidence": 0.4012537407606356,
+   "low_confidence": false,
+   "reason": "margin 0.4013 >= 0.05 and top candidate's score is not dominated by an unreliable embedding match"
+  },
+  "escalation": {
+   "triggered": false,
+   "trigger_reason": null,
+   "trigger_explanation": null,
+   "escalation_started_at": null,
+   "escalation_latency_ms": null,
+   "escalation_result": null,
+   "large_model": "llama3.2:3b"
+  },
+  "summary": {
+   "available": false,
+   "content": null,
+   "unavailable_reason": "LoRA adapter not yet trained (Phase 4 gap) \u2014 no adapter_model.safetensors under incident_summarizer_lora/, and 'incident-summarizer' is not served by Ollama. No substitute model has been used in its place, because a different model's hedging behaviour is not comparable to the fine-tune Phase 4 measured."
+  },
+  "truth": {
+   "true_root_cause": "emailservice",
+   "causal_top1": "ip-192-168-6-79.ap-southeast-2.compute.internal",
+   "naive_top1": "ip-192-168-6-79.ap-southeast-2.compute.internal",
+   "causal_top3_hit": false,
+   "naive_top3_hit": false,
+   "causal_top1_is_injected": false,
+   "naive_top1_is_injected": false
+  }
+ },
+ "escalating": {
+  "type": "update",
+  "incident_id": "re3-ob_emailservice_f4_3",
+  "elapsed_seconds": 5.0,
+  "speed": 10.0,
+  "n_alerts": 3,
+  "new_alert": {
+   "alert_id": "re3-ob_emailservice_f4_3_2024-11-23T15:39:22+00:00_7b13b0b30bd1a0d5",
+   "service": "frontend",
+   "severity": "critical",
+   "signal_type": "metric",
+   "timestamp": "2024-11-23T15:39:22+00:00",
+   "message": "istio-bytes-90 = 1.35455 (robust z=7.64)",
+   "is_injected": false
+  },
+  "causal_ranking": [
+   {
+    "rank": 1,
+    "alert_id": "re3-ob_emailservice_f4_3_2024-11-23T15:39:19+00:00_b708f0639e7b5af2",
+    "service": "adservice",
+    "final_score": 0.827328314896159,
+    "embedding_score": 0.5465662979231806,
+    "timestamp_score": 0.5,
+    "graph_score": 1.0,
+    "embedding_matched_category": "adservice",
+    "embedding_reliable": false,
+    "component_contributions": {
+     "embedding": 0.02732831489615903,
+     "timestamp": 0.15,
+     "graph": 0.65
+    },
+    "component_weights_used": {
+     "embedding": 0.05,
+     "timestamp": 0.3,
+     "graph": 0.65
+    },
+    "dominant_signal_is_unreliable_embedding": false,
+    "is_injected": true
+   },
+   {
+    "rank": 2,
+    "alert_id": "re3-ob_emailservice_f4_3_2024-11-23T15:39:17+00:00_14727c3a66041231",
+    "service": "ip-192-168-6-79.ap-southeast-2.compute.internal",
+    "final_score": 0.4012537407606356,
+    "embedding_score": 0.7250748152127123,
+    "timestamp_score": 1.0,
+    "graph_score": 0.1,
+    "embedding_matched_category": "cartservice",
+    "embedding_reliable": false,
+    "component_contributions": {
+     "embedding": 0.03625374076063562,
+     "timestamp": 0.3,
+     "graph": 0.065
+    },
+    "component_weights_used": {
+     "embedding": 0.05,
+     "timestamp": 0.3,
+     "graph": 0.65
+    },
+    "dominant_signal_is_unreliable_embedding": false,
+    "is_injected": false
+   },
+   {
+    "rank": 3,
+    "alert_id": "re3-ob_emailservice_f4_3_2024-11-23T15:39:22+00:00_7b13b0b30bd1a0d5",
+    "service": "frontend",
+    "final_score": 0.037337864848830636,
+    "embedding_score": 0.7467572969766127,
+    "timestamp_score": 0.0,
+    "graph_score": 0.0,
+    "embedding_matched_category": "emailservice",
+    "embedding_reliable": false,
+    "component_contributions": {
+     "embedding": 0.037337864848830636,
+     "timestamp": 0.0,
+     "graph": 0.0
+    },
+    "component_weights_used": {
+     "embedding": 0.05,
+     "timestamp": 0.3,
+     "graph": 0.65
+    },
+    "dominant_signal_is_unreliable_embedding": true,
+    "is_injected": false
+   }
+  ],
+  "naive_ranking": [
+   {
+    "rank": 1,
+    "alert_id": "re3-ob_emailservice_f4_3_2024-11-23T15:39:22+00:00_7b13b0b30bd1a0d5",
+    "service": "frontend",
+    "final_score": 0.7467572969766127,
+    "embedding_score": 0.7467572969766127,
+    "timestamp_score": null,
+    "graph_score": null,
+    "embedding_matched_category": "emailservice",
+    "embedding_reliable": false,
+    "component_contributions": {
+     "embedding": 0.7467572969766127,
+     "timestamp": 0.0,
+     "graph": 0.0
+    },
+    "component_weights_used": {
+     "embedding": 1.0,
+     "timestamp": 0.0,
+     "graph": 0.0
+    },
+    "dominant_signal_is_unreliable_embedding": true,
+    "is_injected": false
+   },
+   {
+    "rank": 2,
+    "alert_id": "re3-ob_emailservice_f4_3_2024-11-23T15:39:17+00:00_14727c3a66041231",
+    "service": "ip-192-168-6-79.ap-southeast-2.compute.internal",
+    "final_score": 0.7250748152127123,
+    "embedding_score": 0.7250748152127123,
+    "timestamp_score": null,
+    "graph_score": null,
+    "embedding_matched_category": "cartservice",
+    "embedding_reliable": false,
+    "component_contributions": {
+     "embedding": 0.7250748152127123,
+     "timestamp": 0.0,
+     "graph": 0.0
+    },
+    "component_weights_used": {
+     "embedding": 1.0,
+     "timestamp": 0.0,
+     "graph": 0.0
+    },
+    "dominant_signal_is_unreliable_embedding": true,
+    "is_injected": false
+   },
+   {
+    "rank": 3,
+    "alert_id": "re3-ob_emailservice_f4_3_2024-11-23T15:39:19+00:00_b708f0639e7b5af2",
+    "service": "adservice",
+    "final_score": 0.5465662979231806,
+    "embedding_score": 0.5465662979231806,
+    "timestamp_score": null,
+    "graph_score": null,
+    "embedding_matched_category": "adservice",
+    "embedding_reliable": false,
+    "component_contributions": {
+     "embedding": 0.5465662979231806,
+     "timestamp": 0.0,
+     "graph": 0.0
+    },
+    "component_weights_used": {
+     "embedding": 1.0,
+     "timestamp": 0.0,
+     "graph": 0.0
+    },
+    "dominant_signal_is_unreliable_embedding": true,
+    "is_injected": true
+   }
+  ],
+  "confidence": {
+   "top_candidate_id": "re3-ob_emailservice_f4_3_2024-11-23T15:39:19+00:00_b708f0639e7b5af2",
+   "confidence": 0.4260745741355234,
+   "low_confidence": false,
+   "reason": "margin 0.4261 >= 0.05 and top candidate's score is not dominated by an unreliable embedding match"
+  },
+  "escalation": {
+   "triggered": true,
+   "trigger_reason": "embedding_signal_absent",
+   "trigger_explanation": "Top candidate won on timestamp and graph alone \u2014 embedding contributed 3.3% of its score. Phase 6 measured this pattern catching 8/8 flapping-fooled and 10/11 spurious-fooled incidents, while firing on 0/30 clean ones.",
+   "escalation_started_at": 1785505563.9849508,
+   "escalation_latency_ms": null,
+   "escalation_result": null,
+   "large_model": "llama3.2:3b",
+   "fast_path_snapshot": {
+    "top1_service": "adservice",
+    "top1_is_injected": true,
+    "final_score": 0.827328314896159,
+    "confidence": {
+     "top_candidate_id": "re3-ob_emailservice_f4_3_2024-11-23T15:39:19+00:00_b708f0639e7b5af2",
+     "confidence": 0.4260745741355234,
+     "low_confidence": false,
+     "reason": "margin 0.4261 >= 0.05 and top candidate's score is not dominated by an unreliable embedding match"
+    },
+    "trigger_reason": "embedding_signal_absent",
+    "n_alerts": 3
+   }
+  },
+  "summary": {
+   "available": false,
+   "content": null,
+   "unavailable_reason": "LoRA adapter not yet trained (Phase 4 gap) \u2014 no adapter_model.safetensors under incident_summarizer_lora/, and 'incident-summarizer' is not served by Ollama. No substitute model has been used in its place, because a different model's hedging behaviour is not comparable to the fine-tune Phase 4 measured."
+  },
+  "truth": {
+   "true_root_cause": "emailservice",
+   "causal_top1": "adservice",
+   "naive_top1": "frontend",
+   "causal_top3_hit": false,
+   "naive_top3_hit": false,
+   "causal_top1_is_injected": true,
+   "naive_top1_is_injected": false
+  }
+ },
+ "last": {
+  "type": "update",
+  "incident_id": "re3-ob_emailservice_f4_3",
+  "elapsed_seconds": 486.0,
+  "speed": 10.0,
+  "n_alerts": 15,
+  "new_alert": {
+   "alert_id": "re3-ob_emailservice_f4_3_2024-11-23T15:47:23+00:00_f3f6eed9739da065",
+   "service": "productcatalogservice",
+   "severity": "critical",
+   "signal_type": "metric",
+   "timestamp": "2024-11-23T15:47:23+00:00",
+   "message": "container-memory-working-set-bytes = 1.03383e+07 (robust z=6.75)",
+   "is_injected": false
+  },
+  "causal_ranking": [
+   {
+    "rank": 1,
+    "alert_id": "re3-ob_emailservice_f4_3_2024-11-23T15:39:22+00:00_334f8fa0d165b4c7",
+    "service": "redis",
+    "final_score": 0.5121484009590966,
+    "embedding_score": 0.4387722149861285,
+    "timestamp_score": 0.8461538461538461,
+    "graph_score": 0.36363636363636365,
+    "embedding_matched_category": "adservice",
+    "embedding_reliable": false,
+    "component_contributions": {
+     "embedding": 0.021938610749306427,
+     "timestamp": 0.25384615384615383,
+     "graph": 0.2363636363636364
+    },
+    "component_weights_used": {
+     "embedding": 0.05,
+     "timestamp": 0.3,
+     "graph": 0.65
+    },
+    "dominant_signal_is_unreliable_embedding": false,
+    "is_injected": true
+   },
+   {
+    "rank": 2,
+    "alert_id": "re3-ob_emailservice_f4_3_2024-11-23T15:39:19+00:00_b708f0639e7b5af2",
+    "service": "adservice",
+    "final_score": 0.42243321000105416,
+    "embedding_score": 0.5465662979231806,
+    "timestamp_score": 0.9230769230769231,
+    "graph_score": 0.18181818181818182,
+    "embedding_matched_category": "adservice",
+    "embedding_reliable": false,
+    "component_contributions": {
+     "embedding": 0.02732831489615903,
+     "timestamp": 0.27692307692307694,
+     "graph": 0.1181818181818182
+    },
+    "component_weights_used": {
+     "embedding": 0.05,
+     "timestamp": 0.3,
+     "graph": 0.65
+    },
+    "dominant_signal_is_unreliable_embedding": false,
+    "is_injected": true
+   },
+   {
+    "rank": 3,
+    "alert_id": "re3-ob_emailservice_f4_3_2024-11-23T15:39:28+00:00_dc5d58d2df87cd49",
+    "service": "emailservice",
+    "final_score": 0.4141507389169043,
+    "embedding_score": 0.5837140790373871,
+    "timestamp_score": 0.6923076923076923,
+    "graph_score": 0.2727272727272727,
+    "embedding_matched_category": "emailservice",
+    "embedding_reliable": false,
+    "component_contributions": {
+     "embedding": 0.029185703951869358,
+     "timestamp": 0.20769230769230768,
+     "graph": 0.17727272727272728
+    },
+    "component_weights_used": {
+     "embedding": 0.05,
+     "timestamp": 0.3,
+     "graph": 0.65
+    },
+    "dominant_signal_is_unreliable_embedding": false,
+    "is_injected": false
+   },
+   {
+    "rank": 4,
+    "alert_id": "re3-ob_emailservice_f4_3_2024-11-23T15:39:17+00:00_14727c3a66041231",
+    "service": "ip-192-168-6-79.ap-southeast-2.compute.internal",
+    "final_score": 0.4012537407606356,
+    "embedding_score": 0.7250748152127123,
+    "timestamp_score": 1.0,
+    "graph_score": 0.1,
+    "embedding_matched_category": "cartservice",
+    "embedding_reliable": false,
+    "component_contributions": {
+     "embedding": 0.03625374076063562,
+     "timestamp": 0.3,
+     "graph": 0.065
+    },
+    "component_weights_used": {
+     "embedding": 0.05,
+     "timestamp": 0.3,
+     "graph": 0.65
+    },
+    "dominant_signal_is_unreliable_embedding": false,
+    "is_injected": false
+   },
+   {
+    "rank": 5,
+    "alert_id": "re3-ob_emailservice_f4_3_2024-11-23T15:39:52+00:00_217027c4e059bc41",
+    "service": "paymentservice",
+    "final_score": 0.3972792013827501,
+    "embedding_score": 0.7078217898927638,
+    "timestamp_score": 0.6153846153846154,
+    "graph_score": 0.2727272727272727,
+    "embedding_matched_category": "emailservice",
+    "embedding_reliable": false,
+    "component_contributions": {
+     "embedding": 0.03539108949463819,
+     "timestamp": 0.18461538461538463,
+     "graph": 0.17727272727272728
+    },
+    "component_weights_used": {
+     "embedding": 0.05,
+     "timestamp": 0.3,
+     "graph": 0.65
+    },
+    "dominant_signal_is_unreliable_embedding": false,
+    "is_injected": false
+   },
+   {
+    "rank": 6,
+    "alert_id": "re3-ob_emailservice_f4_3_2024-11-23T15:39:25+00:00_93ef8be291ae8bfb",
+    "service": "checkoutservice",
+    "final_score": 0.38491735693243545,
+    "embedding_score": 0.71932615962773,
+    "timestamp_score": 0.7692307692307692,
+    "graph_score": 0.18181818181818182,
+    "embedding_matched_category": "emailservice",
+    "embedding_reliable": false,
+    "component_contributions": {
+     "embedding": 0.0359663079813865,
+     "timestamp": 0.23076923076923073,
+     "graph": 0.1181818181818182
+    },
+    "component_weights_used": {
+     "embedding": 0.05,
+     "timestamp": 0.3,
+     "graph": 0.65
+    },
+    "dominant_signal_is_unreliable_embedding": false,
+    "is_injected": false
+   },
+   {
+    "rank": 7,
+    "alert_id": "re3-ob_emailservice_f4_3_2024-11-23T15:40:28+00:00_c96776a41d466ab0",
+    "service": "currencyservice",
+    "final_score": 0.3519089500905014,
+    "embedding_score": 0.7234936871247132,
+    "timestamp_score": 0.46153846153846156,
+    "graph_score": 0.2727272727272727,
+    "embedding_matched_category": "emailservice",
+    "embedding_reliable": false,
+    "component_contributions": {
+     "embedding": 0.03617468435623566,
+     "timestamp": 0.13846153846153847,
+     "graph": 0.17727272727272728
+    },
+    "component_weights_used": {
+     "embedding": 0.05,
+     "timestamp": 0.3,
+     "graph": 0.65
+    },
+    "dominant_signal_is_unreliable_embedding": false,
+    "is_injected": false
+   },
+   {
+    "rank": 8,
+    "alert_id": "re3-ob_emailservice_f4_3_2024-11-23T15:39:22+00:00_7b13b0b30bd1a0d5",
+    "service": "frontend",
+    "final_score": 0.3502749277858936,
+    "embedding_score": 0.7467572969766127,
+    "timestamp_score": 0.8461538461538461,
+    "graph_score": 0.09090909090909091,
+    "embedding_matched_category": "emailservice",
+    "embedding_reliable": false,
+    "component_contributions": {
+     "embedding": 0.037337864848830636,
+     "timestamp": 0.25384615384615383,
+     "graph": 0.0590909090909091
+    },
+    "component_weights_used": {
+     "embedding": 0.05,
+     "timestamp": 0.3,
+     "graph": 0.65
+    },
+    "dominant_signal_is_unreliable_embedding": false,
+    "is_injected": false
+   },
+   {
+    "rank": 9,
+    "alert_id": "re3-ob_emailservice_f4_3_2024-11-23T15:40:58+00:00_934f9b07c7995821",
+    "service": "shippingservice",
+    "final_score": 0.32803845145852034,
+    "embedding_score": 0.7076221760235536,
+    "timestamp_score": 0.3846153846153846,
+    "graph_score": 0.2727272727272727,
+    "embedding_matched_category": "emailservice",
+    "embedding_reliable": false,
+    "component_contributions": {
+     "embedding": 0.03538110880117768,
+     "timestamp": 0.11538461538461536,
+     "graph": 0.17727272727272728
+    },
+    "component_weights_used": {
+     "embedding": 0.05,
+     "timestamp": 0.3,
+     "graph": 0.65
+    },
+    "dominant_signal_is_unreliable_embedding": false,
+    "is_injected": false
+   },
+   {
+    "rank": 10,
+    "alert_id": "re3-ob_emailservice_f4_3_2024-11-23T15:40:18+00:00_6a59a63653b3ecc7",
+    "service": "recommendationservice",
+    "final_score": 0.31600354723704355,
+    "embedding_score": 0.7256653503352765,
+    "timestamp_score": 0.5384615384615384,
+    "graph_score": 0.18181818181818182,
+    "embedding_matched_category": "emailservice",
+    "embedding_reliable": false,
+    "component_contributions": {
+     "embedding": 0.03628326751676383,
+     "timestamp": 0.16153846153846152,
+     "graph": 0.1181818181818182
+    },
+    "component_weights_used": {
+     "embedding": 0.05,
+     "timestamp": 0.3,
+     "graph": 0.65
+    },
+    "dominant_signal_is_unreliable_embedding": false,
+    "is_injected": false
+   },
+   {
+    "rank": 11,
+    "alert_id": "re3-ob_emailservice_f4_3_2024-11-23T15:41:53+00:00_5f2c4984a35a9dd9",
+    "service": "cartservice",
+    "final_score": 0.30855344159501985,
+    "embedding_score": 0.7794604402920049,
+    "timestamp_score": 0.3076923076923077,
+    "graph_score": 0.2727272727272727,
+    "embedding_matched_category": "emailservice",
+    "embedding_reliable": false,
+    "component_contributions": {
+     "embedding": 0.03897302201460025,
+     "timestamp": 0.09230769230769231,
+     "graph": 0.17727272727272728
+    },
+    "component_weights_used": {
+     "embedding": 0.05,
+     "timestamp": 0.3,
+     "graph": 0.65
+    },
+    "dominant_signal_is_unreliable_embedding": false,
+    "is_injected": false
+   },
+   {
+    "rank": 12,
+    "alert_id": "re3-ob_emailservice_f4_3_2024-11-23T15:47:23+00:00_f3f6eed9739da065",
+    "service": "productcatalogservice",
+    "final_score": 0.2741399441129594,
+    "embedding_score": 0.7555261549864597,
+    "timestamp_score": 0.0,
+    "graph_score": 0.36363636363636365,
+    "embedding_matched_category": "emailservice",
+    "embedding_reliable": false,
+    "component_contributions": {
+     "embedding": 0.03777630774932299,
+     "timestamp": 0.0,
+     "graph": 0.2363636363636364
+    },
+    "component_weights_used": {
+     "embedding": 0.05,
+     "timestamp": 0.3,
+     "graph": 0.65
+    },
+    "dominant_signal_is_unreliable_embedding": false,
+    "is_injected": false
+   },
+   {
+    "rank": 13,
+    "alert_id": "re3-ob_emailservice_f4_3_2024-11-23T15:46:20+00:00_cef3f17c0a3bdf37",
+    "service": "ip-192-168-83-253.ap-southeast-2.compute.internal",
+    "final_score": 0.14626141245163607,
+    "embedding_score": 0.7021513259557981,
+    "timestamp_score": 0.15384615384615385,
+    "graph_score": 0.1,
+    "embedding_matched_category": "cartservice",
+    "embedding_reliable": false,
+    "component_contributions": {
+     "embedding": 0.035107566297789904,
+     "timestamp": 0.046153846153846156,
+     "graph": 0.065
+    },
+    "component_weights_used": {
+     "embedding": 0.05,
+     "timestamp": 0.3,
+     "graph": 0.65
+    },
+    "dominant_signal_is_unreliable_embedding": false,
+    "is_injected": false
+   },
+   {
+    "rank": 14,
+    "alert_id": "re3-ob_emailservice_f4_3_2024-11-23T15:46:48+00:00_c4d0b97074e80495",
+    "service": "ip-192-168-62-166.ap-southeast-2.compute.internal",
+    "final_score": 0.12529864920241102,
+    "embedding_score": 0.744434522509759,
+    "timestamp_score": 0.07692307692307687,
+    "graph_score": 0.1,
+    "embedding_matched_category": "cartservice",
+    "embedding_reliable": false,
+    "component_contributions": {
+     "embedding": 0.03722172612548795,
+     "timestamp": 0.02307692307692306,
+     "graph": 0.065
+    },
+    "component_weights_used": {
+     "embedding": 0.05,
+     "timestamp": 0.3,
+     "graph": 0.65
+    },
+    "dominant_signal_is_unreliable_embedding": false,
+    "is_injected": false
+   },
+   {
+    "rank": 15,
+    "alert_id": "re3-ob_emailservice_f4_3_2024-11-23T15:45:52+00:00_4b6ce6695a17e457",
+    "service": "loadgenerator",
+    "final_score": 0.10700968814172918,
+    "embedding_score": 0.7555783782191989,
+    "timestamp_score": 0.23076923076923073,
+    "graph_score": 0.0,
+    "embedding_matched_category": "emailservice",
+    "embedding_reliable": false,
+    "component_contributions": {
+     "embedding": 0.03777891891095995,
+     "timestamp": 0.06923076923076922,
+     "graph": 0.0
+    },
+    "component_weights_used": {
+     "embedding": 0.05,
+     "timestamp": 0.3,
+     "graph": 0.65
+    },
+    "dominant_signal_is_unreliable_embedding": false,
+    "is_injected": false
+   }
+  ],
+  "naive_ranking": [
+   {
+    "rank": 1,
+    "alert_id": "re3-ob_emailservice_f4_3_2024-11-23T15:41:53+00:00_5f2c4984a35a9dd9",
+    "service": "cartservice",
+    "final_score": 0.7794604402920049,
+    "embedding_score": 0.7794604402920049,
+    "timestamp_score": null,
+    "graph_score": null,
+    "embedding_matched_category": "emailservice",
+    "embedding_reliable": false,
+    "component_contributions": {
+     "embedding": 0.7794604402920049,
+     "timestamp": 0.0,
+     "graph": 0.0
+    },
+    "component_weights_used": {
+     "embedding": 1.0,
+     "timestamp": 0.0,
+     "graph": 0.0
+    },
+    "dominant_signal_is_unreliable_embedding": true,
+    "is_injected": false
+   },
+   {
+    "rank": 2,
+    "alert_id": "re3-ob_emailservice_f4_3_2024-11-23T15:45:52+00:00_4b6ce6695a17e457",
+    "service": "loadgenerator",
+    "final_score": 0.7555783782191989,
+    "embedding_score": 0.7555783782191989,
+    "timestamp_score": null,
+    "graph_score": null,
+    "embedding_matched_category": "emailservice",
+    "embedding_reliable": false,
+    "component_contributions": {
+     "embedding": 0.7555783782191989,
+     "timestamp": 0.0,
+     "graph": 0.0
+    },
+    "component_weights_used": {
+     "embedding": 1.0,
+     "timestamp": 0.0,
+     "graph": 0.0
+    },
+    "dominant_signal_is_unreliable_embedding": true,
+    "is_injected": false
+   },
+   {
+    "rank": 3,
+    "alert_id": "re3-ob_emailservice_f4_3_2024-11-23T15:47:23+00:00_f3f6eed9739da065",
+    "service": "productcatalogservice",
+    "final_score": 0.7555261549864597,
+    "embedding_score": 0.7555261549864597,
+    "timestamp_score": null,
+    "graph_score": null,
+    "embedding_matched_category": "emailservice",
+    "embedding_reliable": false,
+    "component_contributions": {
+     "embedding": 0.7555261549864597,
+     "timestamp": 0.0,
+     "graph": 0.0
+    },
+    "component_weights_used": {
+     "embedding": 1.0,
+     "timestamp": 0.0,
+     "graph": 0.0
+    },
+    "dominant_signal_is_unreliable_embedding": true,
+    "is_injected": false
+   },
+   {
+    "rank": 4,
+    "alert_id": "re3-ob_emailservice_f4_3_2024-11-23T15:39:22+00:00_7b13b0b30bd1a0d5",
+    "service": "frontend",
+    "final_score": 0.7467572969766127,
+    "embedding_score": 0.7467572969766127,
+    "timestamp_score": null,
+    "graph_score": null,
+    "embedding_matched_category": "emailservice",
+    "embedding_reliable": false,
+    "component_contributions": {
+     "embedding": 0.7467572969766127,
+     "timestamp": 0.0,
+     "graph": 0.0
+    },
+    "component_weights_used": {
+     "embedding": 1.0,
+     "timestamp": 0.0,
+     "graph": 0.0
+    },
+    "dominant_signal_is_unreliable_embedding": true,
+    "is_injected": false
+   },
+   {
+    "rank": 5,
+    "alert_id": "re3-ob_emailservice_f4_3_2024-11-23T15:46:48+00:00_c4d0b97074e80495",
+    "service": "ip-192-168-62-166.ap-southeast-2.compute.internal",
+    "final_score": 0.744434522509759,
+    "embedding_score": 0.744434522509759,
+    "timestamp_score": null,
+    "graph_score": null,
+    "embedding_matched_category": "cartservice",
+    "embedding_reliable": false,
+    "component_contributions": {
+     "embedding": 0.744434522509759,
+     "timestamp": 0.0,
+     "graph": 0.0
+    },
+    "component_weights_used": {
+     "embedding": 1.0,
+     "timestamp": 0.0,
+     "graph": 0.0
+    },
+    "dominant_signal_is_unreliable_embedding": true,
+    "is_injected": false
+   },
+   {
+    "rank": 6,
+    "alert_id": "re3-ob_emailservice_f4_3_2024-11-23T15:40:18+00:00_6a59a63653b3ecc7",
+    "service": "recommendationservice",
+    "final_score": 0.7256653503352765,
+    "embedding_score": 0.7256653503352765,
+    "timestamp_score": null,
+    "graph_score": null,
+    "embedding_matched_category": "emailservice",
+    "embedding_reliable": false,
+    "component_contributions": {
+     "embedding": 0.7256653503352765,
+     "timestamp": 0.0,
+     "graph": 0.0
+    },
+    "component_weights_used": {
+     "embedding": 1.0,
+     "timestamp": 0.0,
+     "graph": 0.0
+    },
+    "dominant_signal_is_unreliable_embedding": true,
+    "is_injected": false
+   },
+   {
+    "rank": 7,
+    "alert_id": "re3-ob_emailservice_f4_3_2024-11-23T15:39:17+00:00_14727c3a66041231",
+    "service": "ip-192-168-6-79.ap-southeast-2.compute.internal",
+    "final_score": 0.7250748152127123,
+    "embedding_score": 0.7250748152127123,
+    "timestamp_score": null,
+    "graph_score": null,
+    "embedding_matched_category": "cartservice",
+    "embedding_reliable": false,
+    "component_contributions": {
+     "embedding": 0.7250748152127123,
+     "timestamp": 0.0,
+     "graph": 0.0
+    },
+    "component_weights_used": {
+     "embedding": 1.0,
+     "timestamp": 0.0,
+     "graph": 0.0
+    },
+    "dominant_signal_is_unreliable_embedding": true,
+    "is_injected": false
+   },
+   {
+    "rank": 8,
+    "alert_id": "re3-ob_emailservice_f4_3_2024-11-23T15:40:28+00:00_c96776a41d466ab0",
+    "service": "currencyservice",
+    "final_score": 0.7234936871247132,
+    "embedding_score": 0.7234936871247132,
+    "timestamp_score": null,
+    "graph_score": null,
+    "embedding_matched_category": "emailservice",
+    "embedding_reliable": false,
+    "component_contributions": {
+     "embedding": 0.7234936871247132,
+     "timestamp": 0.0,
+     "graph": 0.0
+    },
+    "component_weights_used": {
+     "embedding": 1.0,
+     "timestamp": 0.0,
+     "graph": 0.0
+    },
+    "dominant_signal_is_unreliable_embedding": true,
+    "is_injected": false
+   },
+   {
+    "rank": 9,
+    "alert_id": "re3-ob_emailservice_f4_3_2024-11-23T15:39:25+00:00_93ef8be291ae8bfb",
+    "service": "checkoutservice",
+    "final_score": 0.71932615962773,
+    "embedding_score": 0.71932615962773,
+    "timestamp_score": null,
+    "graph_score": null,
+    "embedding_matched_category": "emailservice",
+    "embedding_reliable": false,
+    "component_contributions": {
+     "embedding": 0.71932615962773,
+     "timestamp": 0.0,
+     "graph": 0.0
+    },
+    "component_weights_used": {
+     "embedding": 1.0,
+     "timestamp": 0.0,
+     "graph": 0.0
+    },
+    "dominant_signal_is_unreliable_embedding": true,
+    "is_injected": false
+   },
+   {
+    "rank": 10,
+    "alert_id": "re3-ob_emailservice_f4_3_2024-11-23T15:39:52+00:00_217027c4e059bc41",
+    "service": "paymentservice",
+    "final_score": 0.7078217898927638,
+    "embedding_score": 0.7078217898927638,
+    "timestamp_score": null,
+    "graph_score": null,
+    "embedding_matched_category": "emailservice",
+    "embedding_reliable": false,
+    "component_contributions": {
+     "embedding": 0.7078217898927638,
+     "timestamp": 0.0,
+     "graph": 0.0
+    },
+    "component_weights_used": {
+     "embedding": 1.0,
+     "timestamp": 0.0,
+     "graph": 0.0
+    },
+    "dominant_signal_is_unreliable_embedding": true,
+    "is_injected": false
+   },
+   {
+    "rank": 11,
+    "alert_id": "re3-ob_emailservice_f4_3_2024-11-23T15:40:58+00:00_934f9b07c7995821",
+    "service": "shippingservice",
+    "final_score": 0.7076221760235536,
+    "embedding_score": 0.7076221760235536,
+    "timestamp_score": null,
+    "graph_score": null,
+    "embedding_matched_category": "emailservice",
+    "embedding_reliable": false,
+    "component_contributions": {
+     "embedding": 0.7076221760235536,
+     "timestamp": 0.0,
+     "graph": 0.0
+    },
+    "component_weights_used": {
+     "embedding": 1.0,
+     "timestamp": 0.0,
+     "graph": 0.0
+    },
+    "dominant_signal_is_unreliable_embedding": true,
+    "is_injected": false
+   },
+   {
+    "rank": 12,
+    "alert_id": "re3-ob_emailservice_f4_3_2024-11-23T15:46:20+00:00_cef3f17c0a3bdf37",
+    "service": "ip-192-168-83-253.ap-southeast-2.compute.internal",
+    "final_score": 0.7021513259557981,
+    "embedding_score": 0.7021513259557981,
+    "timestamp_score": null,
+    "graph_score": null,
+    "embedding_matched_category": "cartservice",
+    "embedding_reliable": false,
+    "component_contributions": {
+     "embedding": 0.7021513259557981,
+     "timestamp": 0.0,
+     "graph": 0.0
+    },
+    "component_weights_used": {
+     "embedding": 1.0,
+     "timestamp": 0.0,
+     "graph": 0.0
+    },
+    "dominant_signal_is_unreliable_embedding": true,
+    "is_injected": false
+   },
+   {
+    "rank": 13,
+    "alert_id": "re3-ob_emailservice_f4_3_2024-11-23T15:39:28+00:00_dc5d58d2df87cd49",
+    "service": "emailservice",
+    "final_score": 0.5837140790373871,
+    "embedding_score": 0.5837140790373871,
+    "timestamp_score": null,
+    "graph_score": null,
+    "embedding_matched_category": "emailservice",
+    "embedding_reliable": false,
+    "component_contributions": {
+     "embedding": 0.5837140790373871,
+     "timestamp": 0.0,
+     "graph": 0.0
+    },
+    "component_weights_used": {
+     "embedding": 1.0,
+     "timestamp": 0.0,
+     "graph": 0.0
+    },
+    "dominant_signal_is_unreliable_embedding": true,
+    "is_injected": false
+   },
+   {
+    "rank": 14,
+    "alert_id": "re3-ob_emailservice_f4_3_2024-11-23T15:39:19+00:00_b708f0639e7b5af2",
+    "service": "adservice",
+    "final_score": 0.5465662979231806,
+    "embedding_score": 0.5465662979231806,
+    "timestamp_score": null,
+    "graph_score": null,
+    "embedding_matched_category": "adservice",
+    "embedding_reliable": false,
+    "component_contributions": {
+     "embedding": 0.5465662979231806,
+     "timestamp": 0.0,
+     "graph": 0.0
+    },
+    "component_weights_used": {
+     "embedding": 1.0,
+     "timestamp": 0.0,
+     "graph": 0.0
+    },
+    "dominant_signal_is_unreliable_embedding": true,
+    "is_injected": true
+   },
+   {
+    "rank": 15,
+    "alert_id": "re3-ob_emailservice_f4_3_2024-11-23T15:39:22+00:00_334f8fa0d165b4c7",
+    "service": "redis",
+    "final_score": 0.4387722149861285,
+    "embedding_score": 0.4387722149861285,
+    "timestamp_score": null,
+    "graph_score": null,
+    "embedding_matched_category": "adservice",
+    "embedding_reliable": false,
+    "component_contributions": {
+     "embedding": 0.4387722149861285,
+     "timestamp": 0.0,
+     "graph": 0.0
+    },
+    "component_weights_used": {
+     "embedding": 1.0,
+     "timestamp": 0.0,
+     "graph": 0.0
+    },
+    "dominant_signal_is_unreliable_embedding": true,
+    "is_injected": true
+   }
+  ],
+  "confidence": {
+   "top_candidate_id": "re3-ob_emailservice_f4_3_2024-11-23T15:39:22+00:00_334f8fa0d165b4c7",
+   "confidence": 0.08971519095804248,
+   "low_confidence": false,
+   "reason": "margin 0.0897 >= 0.05 and top candidate's score is not dominated by an unreliable embedding match"
+  },
+  "escalation": {
+   "triggered": true,
+   "trigger_reason": "embedding_signal_absent",
+   "trigger_explanation": "Top candidate won on timestamp and graph alone \u2014 embedding contributed 4.3% of its score. Phase 6 measured this pattern catching 8/8 flapping-fooled and 10/11 spurious-fooled incidents, while firing on 0/30 clean ones.",
+   "escalation_started_at": 1785505563.9849508,
+   "escalation_latency_ms": 4240.346300008241,
+   "escalation_result": {
+    "analysis": {
+     "what_broke": "ip-192-168-6-79.ap-southeast-2.compute.internal",
+     "blast_radius": "0.8",
+     "suggested_next_action": "Investigate IP address",
+     "confidence_framing": "Moderate (Score: 0.401)"
+    },
+    "elapsed_ms": 4240.346300008241,
+    "n_candidates_analyzed": 2,
+    "model_available": true,
+    "wall_ms": 4337.920299964026
+   },
+   "large_model": "llama3.2:3b",
+   "fast_path_snapshot": {
+    "top1_service": "adservice",
+    "top1_is_injected": true,
+    "final_score": 0.827328314896159,
+    "confidence": {
+     "top_candidate_id": "re3-ob_emailservice_f4_3_2024-11-23T15:39:19+00:00_b708f0639e7b5af2",
+     "confidence": 0.4260745741355234,
+     "low_confidence": false,
+     "reason": "margin 0.4261 >= 0.05 and top candidate's score is not dominated by an unreliable embedding match"
+    },
+    "trigger_reason": "embedding_signal_absent",
+    "n_alerts": 3
+   }
+  },
+  "summary": {
+   "available": false,
+   "content": null,
+   "unavailable_reason": "LoRA adapter not yet trained (Phase 4 gap) \u2014 no adapter_model.safetensors under incident_summarizer_lora/, and 'incident-summarizer' is not served by Ollama. No substitute model has been used in its place, because a different model's hedging behaviour is not comparable to the fine-tune Phase 4 measured."
+  },
+  "truth": {
+   "true_root_cause": "emailservice",
+   "causal_top1": "redis",
+   "naive_top1": "cartservice",
+   "causal_top3_hit": true,
+   "naive_top3_hit": false,
+   "causal_top1_is_injected": true,
+   "naive_top1_is_injected": false
+  }
+ },
+ "escalation_complete": {
+  "type": "escalation_complete",
+  "incident_id": "re3-ob_emailservice_f4_3",
+  "elapsed_seconds": 11.0,
+  "escalation": {
+   "triggered": true,
+   "trigger_reason": "embedding_signal_absent",
+   "trigger_explanation": "Top candidate won on timestamp and graph alone \u2014 embedding contributed 4.4% of its score. Phase 6 measured this pattern catching 8/8 flapping-fooled and 10/11 spurious-fooled incidents, while firing on 0/30 clean ones.",
+   "escalation_started_at": 1785505563.9849508,
+   "escalation_latency_ms": 4240.346300008241,
+   "escalation_result": {
+    "analysis": {
+     "what_broke": "ip-192-168-6-79.ap-southeast-2.compute.internal",
+     "blast_radius": "0.8",
+     "suggested_next_action": "Investigate IP address",
+     "confidence_framing": "Moderate (Score: 0.401)"
+    },
+    "elapsed_ms": 4240.346300008241,
+    "n_candidates_analyzed": 2,
+    "model_available": true,
+    "wall_ms": 4337.920299964026
+   },
+   "fast_path_snapshot": {
+    "top1_service": "adservice",
+    "top1_is_injected": true,
+    "final_score": 0.827328314896159,
+    "confidence": {
+     "top_candidate_id": "re3-ob_emailservice_f4_3_2024-11-23T15:39:19+00:00_b708f0639e7b5af2",
+     "confidence": 0.4260745741355234,
+     "low_confidence": false,
+     "reason": "margin 0.4261 >= 0.05 and top candidate's score is not dominated by an unreliable embedding match"
+    },
+    "trigger_reason": "embedding_signal_absent",
+    "n_alerts": 3
+   },
+   "large_model": "llama3.2:3b"
+  }
+ },
+ "n_frames": 15
+}

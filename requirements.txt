@@ -1,0 +1,28 @@
+pydantic>=2.7
+pandas>=2.2
+pyarrow>=16.0
+# Second parquet engine, deliberately not redundant. pyarrow ships compiled
+# Arrow DLLs that some managed Windows environments block outright (an
+# Application Control policy blocks them on the development machine), and with
+# pyarrow unimportable pandas has no parquet support at all — which silently
+# breaks every entry point that reads events.parquet. fastparquet has no Arrow
+# dependency, so pandas falls back to it and the pipeline still runs.
+fastparquet>=2024.2
+networkx>=3.3
+matplotlib>=3.9
+requests>=2.32
+tqdm>=4.66
+pytest>=8.2
+sentence-transformers>=3.0
+chromadb>=0.5
+scikit-learn>=1.5
+tabulate>=0.9
+peft>=0.11
+transformers>=4.44
+datasets>=2.20
+accelerate>=0.33
+# Phase 7 dashboard backend (local only — no hosted APIs anywhere in this project)
+fastapi>=0.110
+uvicorn>=0.29
+websockets>=12.0
+httpx>=0.27

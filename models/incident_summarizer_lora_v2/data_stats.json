@@ -1,0 +1,19 @@
+{
+  "audit_before": {
+    "total_examples": 168,
+    "hedge_required_count": 47,
+    "hedge_required_pct": 0.27976190476190477,
+    "non_hedge_count": 121
+  },
+  "audit_after": {
+    "total_examples": 296,
+    "hedge_required_count": 175,
+    "hedge_required_pct": 0.5912162162162162,
+    "non_hedge_count": 121
+  },
+  "additional_hedge_examples": 150,
+  "target": 150,
+  "candidate_pool": 600,
+  "pool_hedge_rate": 0.36,
+  "v2_val_hedge_holdout": 22
+}

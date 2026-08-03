@@ -1,0 +1,61 @@
+INFO httpx: HTTP Request: GET https://huggingface.co/api/agent-harnesses "HTTP/1.1 200 OK"
+INFO httpx: HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+WARNING huggingface_hub.utils._http: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+INFO httpx: HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-0.5B-Instruct/7ae557604adf67be50417f59c2c2f167def9a775/config.json "HTTP/1.1 200 OK"
+INFO httpx: HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+INFO httpx: HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-0.5B-Instruct/7ae557604adf67be50417f59c2c2f167def9a775/tokenizer_config.json "HTTP/1.1 200 OK"
+INFO httpx: HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-0.5B-Instruct/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+INFO httpx: HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-0.5B-Instruct/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+INFO httpx: HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-0.5B-Instruct "HTTP/1.1 200 OK"
+INFO httpx: HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+INFO httpx: HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-0.5B-Instruct/7ae557604adf67be50417f59c2c2f167def9a775/config.json "HTTP/1.1 200 OK"
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+INFO httpx: HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+INFO httpx: HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-0.5B-Instruct/7ae557604adf67be50417f59c2c2f167def9a775/config.json "HTTP/1.1 200 OK"
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   0%|          | 1/290 [00:00<04:36,  1.04it/s]Loading weights:  38%|###8      | 111/290 [00:01<00:01, 139.83it/s]Loading weights:  57%|#####6    | 165/290 [00:01<00:00, 127.32it/s]Loading weights:  69%|######8   | 200/290 [00:01<00:00, 114.38it/s]Loading weights:  78%|#######7  | 225/290 [00:02<00:00, 124.99it/s]Loading weights:  86%|########5 | 248/290 [00:02<00:00, 123.44it/s]Loading weights:  92%|#########2| 267/290 [00:02<00:00, 131.14it/s]Loading weights:  99%|#########8| 286/290 [00:02<00:00, 139.46it/s]Loading weights: 100%|##########| 290/290 [00:02<00:00, 116.16it/s]
+INFO httpx: HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+INFO httpx: HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-0.5B-Instruct/7ae557604adf67be50417f59c2c2f167def9a775/generation_config.json "HTTP/1.1 200 OK"
+INFO __main__: Training on CPU (Intel64 Family 6 Model 186 Stepping 2, GenuineIntel) — budget 4h
+  0%|          | 0/63 [00:00<?, ?it/s]  2%|1         | 1/63 [03:47<3:55:23, 227.80s/it]  3%|3         | 2/63 [06:47<3:22:52, 199.55s/it]  5%|4         | 3/63 [08:13<2:27:50, 147.84s/it]  6%|6         | 4/63 [09:20<1:53:50, 115.77s/it]  8%|7         | 5/63 [12:02<2:07:53, 132.29s/it] 10%|9         | 6/63 [18:49<3:34:30, 225.80s/it] 11%|#1        | 7/63 [23:57<3:55:42, 252.55s/it] 13%|#2        | 8/63 [29:09<4:09:03, 271.69s/it] 14%|#4        | 9/63 [34:44<4:22:13, 291.37s/it] 16%|#5        | 10/63 [38:59<4:07:30, 280.19s/it] 17%|#7        | 11/63 [42:06<3:38:10, 251.74s/it] 19%|#9        | 12/63 [45:08<3:15:53, 230.46s/it] 21%|##        | 13/63 [46:49<2:39:19, 191.19s/it] 22%|##2       | 14/63 [47:43<2:02:15, 149.71s/it] 24%|##3       | 15/63 [50:10<1:59:09, 148.95s/it] 25%|##5       | 16/63 [53:05<2:02:54, 156.90s/it] 27%|##6       | 17/63 [56:25<2:10:04, 169.66s/it] 29%|##8       | 18/63 [59:36<2:12:14, 176.32s/it] 30%|###       | 19/63 [1:02:59<2:15:02, 184.16s/it] 32%|###1      | 20/63 [1:05:52<2:09:34, 180.81s/it] 33%|###3      | 21/63 [1:09:20<2:12:22, 189.12s/it]                                                     33%|###3      | 21/63 [1:09:20<2:12:22, 189.12s/it]
+  0%|          | 0/5 [00:00<?, ?it/s][A
+ 40%|####      | 2/5 [01:10<01:45, 35.26s/it][A
+ 60%|######    | 3/5 [02:24<01:42, 51.36s/it][A
+ 80%|########  | 4/5 [03:37<00:59, 59.41s/it][A
+100%|##########| 5/5 [04:13<00:00, 51.35s/it][A                                                    
+                                             [A 33%|###3      | 21/63 [1:14:47<2:12:22, 189.12s/it]
+100%|##########| 5/5 [04:13<00:00, 51.35s/it][A
+                                             [AINFO httpx: HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+INFO httpx: HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-0.5B-Instruct/7ae557604adf67be50417f59c2c2f167def9a775/config.json "HTTP/1.1 200 OK"
+INFO httpx: HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+INFO httpx: HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-0.5B-Instruct/7ae557604adf67be50417f59c2c2f167def9a775/config.json "HTTP/1.1 200 OK"
+ 35%|###4      | 22/63 [1:18:14<3:19:52, 292.49s/it] 37%|###6      | 23/63 [1:21:32<2:56:03, 264.09s/it] 38%|###8      | 24/63 [1:24:38<2:36:31, 240.81s/it] 40%|###9      | 25/63 [1:27:45<2:22:17, 224.66s/it] 41%|####1     | 26/63 [1:30:22<2:05:59, 204.31s/it] 43%|####2     | 27/63 [1:33:22<1:58:14, 197.08s/it] 44%|####4     | 28/63 [1:37:05<1:59:26, 204.77s/it] 46%|####6     | 29/63 [1:40:29<1:55:51, 204.45s/it] 48%|####7     | 30/63 [1:43:47<1:51:24, 202.55s/it] 49%|####9     | 31/63 [1:45:28<1:31:50, 172.20s/it] 51%|#####     | 32/63 [1:47:34<1:21:46, 158.27s/it] 52%|#####2    | 33/63 [1:50:56<1:25:42, 171.41s/it] 54%|#####3    | 34/63 [1:52:26<1:11:02, 147.00s/it] 56%|#####5    | 35/63 [1:55:28<1:13:25, 157.35s/it] 57%|#####7    | 36/63 [1:58:28<1:13:52, 164.15s/it] 59%|#####8    | 37/63 [2:01:43<1:15:09, 173.44s/it] 60%|######    | 38/63 [2:04:59<1:15:04, 180.20s/it] 62%|######1   | 39/63 [2:07:41<1:09:55, 174.83s/it] 63%|######3   | 40/63 [2:08:29<52:29, 136.92s/it]   65%|######5   | 41/63 [2:09:51<44:08, 120.38s/it] 67%|######6   | 42/63 [2:13:01<49:24, 141.19s/it]                                                   67%|######6   | 42/63 [2:13:01<49:24, 141.19s/it]
+  0%|          | 0/5 [00:00<?, ?it/s][A
+ 40%|####      | 2/5 [02:08<03:13, 64.45s/it][A
+ 60%|######    | 3/5 [04:20<03:05, 92.58s/it][A
+ 80%|########  | 4/5 [06:27<01:45, 105.43s/it][A
+100%|##########| 5/5 [07:30<00:00, 90.67s/it] [A                                                  
+                                             [A 67%|######6   | 42/63 [2:21:44<49:24, 141.19s/it]
+100%|##########| 5/5 [07:30<00:00, 90.67s/it][A
+                                             [AINFO httpx: HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+INFO httpx: HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-0.5B-Instruct/7ae557604adf67be50417f59c2c2f167def9a775/config.json "HTTP/1.1 200 OK"
+INFO httpx: HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+INFO httpx: HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-0.5B-Instruct/7ae557604adf67be50417f59c2c2f167def9a775/config.json "HTTP/1.1 200 OK"
+ 68%|######8   | 43/63 [2:27:44<2:01:14, 363.70s/it] 70%|######9   | 44/63 [2:34:05<1:56:48, 368.87s/it] 71%|#######1  | 45/63 [2:40:45<1:53:27, 378.17s/it] 73%|#######3  | 46/63 [2:42:35<1:24:21, 297.74s/it] 75%|#######4  | 47/63 [2:43:50<1:01:37, 231.10s/it] 76%|#######6  | 48/63 [2:45:00<45:41, 182.77s/it]   78%|#######7  | 49/63 [2:46:04<34:20, 147.17s/it] 79%|#######9  | 50/63 [2:47:11<26:40, 123.09s/it] 81%|########  | 51/63 [2:48:27<21:47, 108.95s/it] 83%|########2 | 52/63 [2:49:45<18:14, 99.47s/it]  84%|########4 | 53/63 [2:51:07<15:44, 94.43s/it] 86%|########5 | 54/63 [2:52:17<13:02, 86.95s/it] 87%|########7 | 55/63 [2:53:26<10:53, 81.63s/it] 89%|########8 | 56/63 [2:54:27<08:48, 75.46s/it] 90%|######### | 57/63 [2:55:34<07:18, 73.02s/it] 92%|#########2| 58/63 [2:56:41<05:55, 71.15s/it] 94%|#########3| 59/63 [10:06:24<8:38:58, 7784.64s/it] 95%|#########5| 60/63 [10:07:35<4:33:32, 5470.67s/it] 97%|#########6| 61/63 [10:08:50<2:08:23, 3851.97s/it] 98%|#########8| 62/63 [10:10:03<45:18, 2718.16s/it]  100%|##########| 63/63 [10:11:08<00:00, 1922.32s/it]                                                    100%|##########| 63/63 [10:11:08<00:00, 1922.32s/it]
+  0%|          | 0/5 [00:00<?, ?it/s][A
+ 40%|####      | 2/5 [00:22<00:34, 11.46s/it][A
+ 60%|######    | 3/5 [00:43<00:30, 15.07s/it][A
+ 80%|########  | 4/5 [01:03<00:17, 17.06s/it][A
+100%|##########| 5/5 [01:14<00:00, 15.03s/it][A                                                    
+                                             [A100%|##########| 63/63 [10:12:44<00:00, 1922.32s/it]
+100%|##########| 5/5 [01:14<00:00, 15.03s/it][A
+                                             [AINFO httpx: HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+INFO httpx: HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-0.5B-Instruct/7ae557604adf67be50417f59c2c2f167def9a775/config.json "HTTP/1.1 200 OK"
+INFO httpx: HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+INFO httpx: HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-0.5B-Instruct/7ae557604adf67be50417f59c2c2f167def9a775/config.json "HTTP/1.1 200 OK"
+                                                    100%|##########| 63/63 [10:12:45<00:00, 1922.32s/it]100%|##########| 63/63 [10:12:45<00:00, 583.57s/it] 
+INFO httpx: HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+INFO httpx: HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-0.5B-Instruct/7ae557604adf67be50417f59c2c2f167def9a775/config.json "HTTP/1.1 200 OK"
+INFO httpx: HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+INFO httpx: HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-0.5B-Instruct/7ae557604adf67be50417f59c2c2f167def9a775/config.json "HTTP/1.1 200 OK"
+WARNING __main__: Training exceeded the 4h budget (10.2h) — documented in results.

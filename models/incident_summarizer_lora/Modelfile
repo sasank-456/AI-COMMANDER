@@ -1,0 +1,11 @@
+FROM ./incident-summarizer-f16.gguf
+TEMPLATE """{{ if .System }}<|im_start|>system
+{{ .System }}<|im_end|>
+{{ end }}{{ if .Prompt }}<|im_start|>user
+{{ .Prompt }}<|im_end|>
+{{ end }}<|im_start|>assistant
+{{ .Response }}"""
+SYSTEM "You are an incident summarizer for on-call engineers. Given ranked alerts and the ranker's confidence signals, produce a JSON object with keys \"what_broke\", \"blast_radius\", \"suggested_next_action\", \"confidence_framing\". Match your language to the confidence signals: hedge explicitly when low_confidence or unreliable-embedding flags are set; state the cause plainly only when the ranker is confident."
+PARAMETER temperature 0
+PARAMETER num_predict 512
+PARAMETER stop "<|im_end|>"

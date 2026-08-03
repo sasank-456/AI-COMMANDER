@@ -1,0 +1,212 @@
+[
+  {
+    "difficulty": "hard",
+    "incident_id": "re3-ob_adservice_f3_1",
+    "n_alerting_services": 16,
+    "n_events": 5868,
+    "true_root_cause": "adservice"
+  },
+  {
+    "difficulty": "hard",
+    "incident_id": "re3-ob_adservice_f3_2",
+    "n_alerting_services": 15,
+    "n_events": 5455,
+    "true_root_cause": "adservice"
+  },
+  {
+    "difficulty": "hard",
+    "incident_id": "re3-ob_adservice_f3_3",
+    "n_alerting_services": 14,
+    "n_events": 5445,
+    "true_root_cause": "adservice"
+  },
+  {
+    "difficulty": "hard",
+    "incident_id": "re3-ob_adservice_f4_1",
+    "n_alerting_services": 16,
+    "n_events": 5914,
+    "true_root_cause": "adservice"
+  },
+  {
+    "difficulty": "hard",
+    "incident_id": "re3-ob_adservice_f4_2",
+    "n_alerting_services": 15,
+    "n_events": 5917,
+    "true_root_cause": "adservice"
+  },
+  {
+    "difficulty": "hard",
+    "incident_id": "re3-ob_adservice_f4_3",
+    "n_alerting_services": 13,
+    "n_events": 5876,
+    "true_root_cause": "adservice"
+  },
+  {
+    "difficulty": "hard",
+    "incident_id": "re3-ob_adservice_f5_1",
+    "n_alerting_services": 15,
+    "n_events": 5860,
+    "true_root_cause": "adservice"
+  },
+  {
+    "difficulty": "hard",
+    "incident_id": "re3-ob_adservice_f5_2",
+    "n_alerting_services": 16,
+    "n_events": 5847,
+    "true_root_cause": "adservice"
+  },
+  {
+    "difficulty": "hard",
+    "incident_id": "re3-ob_adservice_f5_3",
+    "n_alerting_services": 14,
+    "n_events": 5907,
+    "true_root_cause": "adservice"
+  },
+  {
+    "difficulty": "hard",
+    "incident_id": "re3-ob_cartservice_f1_1",
+    "n_alerting_services": 14,
+    "n_events": 5922,
+    "true_root_cause": "cartservice"
+  },
+  {
+    "difficulty": "hard",
+    "incident_id": "re3-ob_cartservice_f1_2",
+    "n_alerting_services": 14,
+    "n_events": 5893,
+    "true_root_cause": "cartservice"
+  },
+  {
+    "difficulty": "hard",
+    "incident_id": "re3-ob_cartservice_f1_3",
+    "n_alerting_services": 15,
+    "n_events": 5865,
+    "true_root_cause": "cartservice"
+  },
+  {
+    "difficulty": "hard",
+    "incident_id": "re3-ob_currencyservice_f1_1",
+    "n_alerting_services": 13,
+    "n_events": 5825,
+    "true_root_cause": "currencyservice"
+  },
+  {
+    "difficulty": "hard",
+    "incident_id": "re3-ob_currencyservice_f1_2",
+    "n_alerting_services": 15,
+    "n_events": 5841,
+    "true_root_cause": "currencyservice"
+  },
+  {
+    "difficulty": "hard",
+    "incident_id": "re3-ob_currencyservice_f1_3",
+    "n_alerting_services": 15,
+    "n_events": 5827,
+    "true_root_cause": "currencyservice"
+  },
+  {
+    "difficulty": "hard",
+    "incident_id": "re3-ob_emailservice_f1_1",
+    "n_alerting_services": 16,
+    "n_events": 5914,
+    "true_root_cause": "emailservice"
+  },
+  {
+    "difficulty": "hard",
+    "incident_id": "re3-ob_emailservice_f1_2",
+    "n_alerting_services": 13,
+    "n_events": 5813,
+    "true_root_cause": "emailservice"
+  },
+  {
+    "difficulty": "hard",
+    "incident_id": "re3-ob_emailservice_f1_3",
+    "n_alerting_services": 15,
+    "n_events": 5883,
+    "true_root_cause": "emailservice"
+  },
+  {
+    "difficulty": "hard",
+    "incident_id": "re3-ob_emailservice_f2_1",
+    "n_alerting_services": 15,
+    "n_events": 5828,
+    "true_root_cause": "emailservice"
+  },
+  {
+    "difficulty": "hard",
+    "incident_id": "re3-ob_emailservice_f2_2",
+    "n_alerting_services": 16,
+    "n_events": 5923,
+    "true_root_cause": "emailservice"
+  },
+  {
+    "difficulty": "hard",
+    "incident_id": "re3-ob_emailservice_f2_3",
+    "n_alerting_services": 14,
+    "n_events": 5916,
+    "true_root_cause": "emailservice"
+  },
+  {
+    "difficulty": "hard",
+    "incident_id": "re3-ob_emailservice_f3_1",
+    "n_alerting_services": 15,
+    "n_events": 5949,
+    "true_root_cause": "emailservice"
+  },
+  {
+    "difficulty": "hard",
+    "incident_id": "re3-ob_emailservice_f3_2",
+    "n_alerting_services": 15,
+    "n_events": 5871,
+    "true_root_cause": "emailservice"
+  },
+  {
+    "difficulty": "hard",
+    "incident_id": "re3-ob_emailservice_f3_3",
+    "n_alerting_services": 15,
+    "n_events": 5932,
+    "true_root_cause": "emailservice"
+  },
+  {
+    "difficulty": "hard",
+    "incident_id": "re3-ob_emailservice_f4_1",
+    "n_alerting_services": 15,
+    "n_events": 5874,
+    "true_root_cause": "emailservice"
+  },
+  {
+    "difficulty": "hard",
+    "incident_id": "re3-ob_emailservice_f4_2",
+    "n_alerting_services": 16,
+    "n_events": 5897,
+    "true_root_cause": "emailservice"
+  },
+  {
+    "difficulty": "hard",
+    "incident_id": "re3-ob_emailservice_f4_3",
+    "n_alerting_services": 16,
+    "n_events": 5937,
+    "true_root_cause": "emailservice"
+  },
+  {
+    "difficulty": "hard",
+    "incident_id": "re3-ob_emailservice_f5_1",
+    "n_alerting_services": 14,
+    "n_events": 5886,
+    "true_root_cause": "emailservice"
+  },
+  {
+    "difficulty": "hard",
+    "incident_id": "re3-ob_emailservice_f5_2",
+    "n_alerting_services": 14,
+    "n_events": 5852,
+    "true_root_cause": "emailservice"
+  },
+  {
+    "difficulty": "hard",
+    "incident_id": "re3-ob_emailservice_f5_3",
+    "n_alerting_services": 15,
+    "n_events": 5894,
+    "true_root_cause": "emailservice"
+  }
+]
