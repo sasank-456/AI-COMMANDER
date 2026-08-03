@@ -22,8 +22,12 @@ export function IncidentProvider({ children }) {
   const [paused, setPaused] = useState(false);
 
   useEffect(() => {
-    fetch('/api/demo')
-      .then((response) => response.json())
+    const backendUrl = import.meta.env.VITE_WS_BACKEND_URL || window.location.host;
+    fetch(`${window.location.protocol}//${backendUrl}/api/demo`)
+      .then((response) => {
+        if (!response.ok) throw new Error(`HTTP error! status: ${response.status}`);
+        return response.json();
+      })
       .then(setMeta)
       .catch((err) => setMetaError(String(err)));
   }, []);
